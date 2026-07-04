@@ -1,0 +1,16 @@
+from sqlalchemy import create_engine
+
+
+def get_engine():
+    server = r"(localdb)\MSSQLLocalDB"
+    database = "HR_Analytics"
+
+    connection_string = (
+        f"mssql+pyodbc://@{server}/{database}"
+        "?driver=ODBC+Driver+17+for+SQL+Server"
+        "&trusted_connection=yes"
+    )
+
+    engine = create_engine(connection_string)
+
+    return engine

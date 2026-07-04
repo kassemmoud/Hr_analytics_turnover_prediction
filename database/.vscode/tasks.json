@@ -1,0 +1,21 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "sqlproj: Build HR_Analytics",
+			"type": "process",
+			"command": "dotnet",
+			"args": [
+				"build",
+				"c:/Users/favor/OneDrive/Área de Trabalho/PROJETOS/PORTIFOLIO/02_hr_analytics_turnover_prediction/HR_Analytics/HR_Analytics.sqlproj"
+			],
+			"problemMatcher": "$sqlproj-problem-matcher",
+			"isBackground": true,
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"detail": "Compila o HR_Analytics projeto SQL"
+		}
+	]
+}
